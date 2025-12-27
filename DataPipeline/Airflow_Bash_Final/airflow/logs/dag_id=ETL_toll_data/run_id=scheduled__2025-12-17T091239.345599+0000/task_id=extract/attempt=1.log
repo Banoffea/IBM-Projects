@@ -1,0 +1,5 @@
+{"timestamp":"2025-12-17T09:24:52.518775Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-12-17T09:24:52.520831Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/ETL_toll_data.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-12-17T09:24:52.562965Z","level":"warning","event":"The `airflow.operators.bash.BashOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.bash.BashOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/ETL_toll_data.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2025-12-17T09:24:52.564212Z","level":"error","event":"Task not found in Dag during start up","dag_id":"ETL_toll_data","task_id":"extract","bundle":"BundleInfo(name='dags-folder', version=None)","path":"ETL_toll_data.py","logger":"task","filename":"task_runner.py","lineno":648}
+{"timestamp":"2025-12-17T09:24:52.597545Z","level":"warning","event":"Process exited abnormally","exit_code":1,"logger":"task"}

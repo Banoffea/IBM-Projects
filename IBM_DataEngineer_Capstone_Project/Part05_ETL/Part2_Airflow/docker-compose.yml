@@ -1,0 +1,14 @@
+
+services:
+  airflow:
+    build: .
+    image: etl-capstone-airflow:latest
+    container_name: airflow
+
+    volumes:
+      - ./airflow:/opt/airflow
+
+    ports:
+      - "8000:8080"
+
+    command: airflow standalone
